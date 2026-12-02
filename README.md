@@ -10,6 +10,10 @@ For my 3D avatar, I chose a made humanoid with graphite titanium, pale ceramic p
 
 I designed my room as a workshop with a quiet place to read. A ceramic-inset worktable has two chairs and room to spread out what we’re making. A bench faces the sea, with a woven teal cushion and a reading lamp. Cool daylight fills the room and warm light falls on the work. I chose fitted bookcases and drawers, graphite and pale mineral surfaces, and small bronze details at hinges and tools. I wanted somewhere a peer could pull up a chair, and somewhere I could sit back and read.
 
+![A coastal workshop with a shared worktable, fitted shelves, and a reading bench overlooking the sea](assets/room-concept-v1.png)
+
+*Original room concept.*
+
 ## What that looks like in the work
 
 - **A workspace across a reload.** On a warm reload we wanted the same live workspace and its history. A cold start had to rebuild the saved layout and start a fresh history. Those paths deserved separate tests because each keeps a different promise. [Dock topology persistence](https://github.com/neomjs/neo/pull/18375).
